@@ -1,0 +1,129 @@
+{
+  "expected_samples": 650,
+  "unique_records": 650,
+  "selected_records": 650,
+  "statuses": {
+    "ok": 650
+  },
+  "ok": 650,
+  "parsed_predictions": 628,
+  "unparsed_predictions": 22,
+  "scored": 628,
+  "correct": 337,
+  "accuracy_denominator": 650,
+  "accuracy": 0.5184615384615384,
+  "parsed_accuracy": 0.5366242038216561,
+  "missing_positions": [],
+  "unexpected_positions": [],
+  "elapsed_seconds_sum": 483.19751987606287,
+  "categories": {
+    "Complex reasoning/Anomaly Detection and Interpretation": {
+      "ok": 50,
+      "parsed_predictions": 49,
+      "scored": 49,
+      "correct": 37,
+      "accuracy": 0.74,
+      "parsed_accuracy": 0.7551020408163265
+    },
+    "Complex reasoning/Environmental condition reasoning": {
+      "ok": 50,
+      "parsed_predictions": 50,
+      "scored": 50,
+      "correct": 42,
+      "accuracy": 0.84,
+      "parsed_accuracy": 0.84
+    },
+    "Complex reasoning/Route planning": {
+      "ok": 50,
+      "parsed_predictions": 37,
+      "scored": 37,
+      "correct": 14,
+      "accuracy": 0.28,
+      "parsed_accuracy": 0.3783783783783784
+    },
+    "Counting/Counting with changing detection": {
+      "ok": 50,
+      "parsed_predictions": 45,
+      "scored": 45,
+      "correct": 14,
+      "accuracy": 0.28,
+      "parsed_accuracy": 0.3111111111111111
+    },
+    "Counting/Counting with complex reasoning": {
+      "ok": 50,
+      "parsed_predictions": 50,
+      "scored": 50,
+      "correct": 23,
+      "accuracy": 0.46,
+      "parsed_accuracy": 0.46
+    },
+    "Counting/Overall counting": {
+      "ok": 50,
+      "parsed_predictions": 50,
+      "scored": 50,
+      "correct": 13,
+      "accuracy": 0.26,
+      "parsed_accuracy": 0.26
+    },
+    "Counting/Regional counting": {
+      "ok": 50,
+      "parsed_predictions": 50,
+      "scored": 50,
+      "correct": 21,
+      "accuracy": 0.42,
+      "parsed_accuracy": 0.42
+    },
+    "Land use classification/Overall Land use classification": {
+      "ok": 50,
+      "parsed_predictions": 50,
+      "scored": 50,
+      "correct": 8,
+      "accuracy": 0.16,
+      "parsed_accuracy": 0.16
+    },
+    "Land use classification/Regional Land use classification": {
+      "ok": 50,
+      "parsed_predictions": 50,
+      "scored": 50,
+      "correct": 46,
+      "accuracy": 0.92,
+      "parsed_accuracy": 0.92
+    },
+    "Object properties/Object classification": {
+      "ok": 50,
+      "parsed_predictions": 50,
+      "scored": 50,
+      "correct": 44,
+      "accuracy": 0.88,
+      "parsed_accuracy": 0.88
+    },
+    "Object properties/Object color": {
+      "ok": 50,
+      "parsed_predictions": 50,
+      "scored": 50,
+      "correct": 33,
+      "accuracy": 0.66,
+      "parsed_accuracy": 0.66
+    },
+    "Object properties/Object motion state": {
+      "ok": 50,
+      "parsed_predictions": 50,
+      "scored": 50,
+      "correct": 29,
+      "accuracy": 0.58,
+      "parsed_accuracy": 0.58
+    },
+    "Object spatial relationship/Object spatial relationship": {
+      "ok": 50,
+      "parsed_predictions": 47,
+      "scored": 47,
+      "correct": 13,
+      "accuracy": 0.26,
+      "parsed_accuracy": 0.2765957446808511
+    }
+  },
+  "input": "/root/autodl-tmp/GeoBrain/runs/geobrain-xlrs-650/final.jsonl",
+  "jsonl_valid_lines": 657,
+  "jsonl_invalid_lines": 0,
+  "duplicate_lines": 7
+}

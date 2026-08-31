@@ -1,0 +1,25 @@
+{
+  "repository": "initiacms/XLRS-Bench-lite",
+  "revision": "e540ee2aa745ce9a83784ae76541ddb7f79f03ac",
+  "endpoint": "https://hf-mirror.com",
+  "dataset_path": "/root/autodl-tmp/data/XLRS-Bench-lite-3080",
+  "rows": 3080,
+  "arrow_shards": 74,
+  "arrow_bytes": 38188973888,
+  "category_counts": {
+    "Complex reasoning/Anomaly Detection and Interpretation": 100,
+    "Complex reasoning/Environmental condition reasoning": 100,
+    "Complex reasoning/Route planning": 100,
+    "Counting/Counting with changing detection": 60,
+    "Counting/Counting with complex reasoning": 100,
+    "Counting/Overall counting": 60,
+    "Counting/Regional counting": 100,
+    "Land use classification/Overall Land use classification": 100,
+    "Land use classification/Regional Land use classification": 200,
+    "Object properties/Object classification": 800,
+    "Object properties/Object color": 800,
+    "Object properties/Object motion state": 60,
+    "Object spatial relationship/Object spatial relationship": 500
+  },
+  "verified": true
+}
